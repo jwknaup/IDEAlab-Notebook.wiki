@@ -1,0 +1,5 @@
+Welcome to the IDEAlab-Notebook wiki!
+
+Link to [page](https://github.com/jwknaup/IDEAlab-Notebook/wiki/file)
+
+$$y = 2x$$
